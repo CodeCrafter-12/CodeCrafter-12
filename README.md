@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey, I'm Code Crafter! ⚒️
 
-<!--
-**CodeCrafter-12/CodeCrafter-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I believe good ideas deserve to become real things.
 
-Here are some ideas to get you started:
+I enjoy building digital products, experimenting with technologies, and creating software that solves interesting problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+- Software development
+- Web technologies
+- UI/UX and digital experiences
+- Creative coding
+- Open-source tools
+
+### What you'll find here
+- Personal projects
+- Useful utilities
+- Development experiments
+- Open-source contributions
+- Things built just for fun
+
+**Think it. Design it. Build it. Ship it.**
